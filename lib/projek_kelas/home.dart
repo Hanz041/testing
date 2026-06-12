@@ -2,6 +2,7 @@ import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:newnew/main.dart';
 import 'package:newnew/projek_kelas/about.dart';
+import 'package:newnew/projek_kelas/sisum/halaman/halutama.dart';
 
 class Beranda extends StatelessWidget{
   @override
@@ -20,7 +21,9 @@ class Beranda extends StatelessWidget{
               Navigator.push(context, MaterialPageRoute(builder: (context) => Project1(),));
             }, child: Text('Project 1',)) ,
             Padding(padding: EdgeInsets.all(10)),
-            ElevatedButton(style: ButtonStyle(backgroundColor: WidgetStatePropertyAll(Colors.amber), fixedSize: WidgetStatePropertyAll(Size(300,50))),onPressed:(){}, child: Text('Project 2')),
+            ElevatedButton(style: ButtonStyle(backgroundColor: WidgetStatePropertyAll(Colors.amber), fixedSize: WidgetStatePropertyAll(Size(300,50))),onPressed:(){
+              Navigator.push(context, MaterialPageRoute(builder: (context) => HalFakultas()));
+            }, child: Text('Project 2')),
             Padding(padding: EdgeInsets.all(10)),
             ElevatedButton(style: ButtonStyle(backgroundColor: WidgetStatePropertyAll(Colors.amber), fixedSize: WidgetStatePropertyAll(Size(300,50))),onPressed:(){
               Navigator.push(context, MaterialPageRoute(builder: (context) => AboutPage(),));
